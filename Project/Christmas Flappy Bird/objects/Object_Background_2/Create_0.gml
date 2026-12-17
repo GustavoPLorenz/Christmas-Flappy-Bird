@@ -1,0 +1,1 @@
+global.Speed = 0
